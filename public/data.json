@@ -1,0 +1,62 @@
+[
+  {
+    "ticketId": "TICK1001",
+    "subject": "Unable to access email",
+    "description": "I can't log into my email account since this morning.",
+    "status": "Submitted",
+    "priority": "High",
+    "category": "IT Support",
+    "createdAt": "2025-09-24T09:00:00Z",
+    "assignedTo": "John Doe",
+    "requestedBy": "Jane Smith",
+    "userImg": "https://i.ibb.co/bj69Xkys/images.jpg"
+  },
+  {
+    "ticketId": "TICK1002",
+    "subject": "Laptop running slow",
+    "description": "The laptop takes too long to start and freezes frequently.",
+    "status": "Reviewed",
+    "priority": "Medium",
+    "category": "Hardware",
+    "createdAt": "2025-09-23T14:30:00Z",
+    "assignedTo": "Alice Johnson",
+    "requestedBy": "Mike Taylor",
+    "userImg": "https://i.ibb.co/bj69Xkys/images.jpg"
+  },
+  {
+    "ticketId": "TICK1003",
+    "subject": "VPN connection issues",
+    "description": "Cannot connect to the company VPN from home.",
+    "status": "Pending",
+    "priority": "High",
+    "category": "Network",
+    "createdAt": "2025-09-22T08:15:00Z",
+    "assignedTo": "David Lee",
+    "requestedBy": "Rachel Green",
+    "userImg": "https://i.ibb.co/bj69Xkys/images.jpg"
+  },
+  {
+    "ticketId": "TICK1004",
+    "subject": "Request for software installation",
+    "description": "Need Adobe Photoshop installed on my system for a project.",
+    "status": "Pending",
+    "priority": "Low",
+    "category": "Software",
+    "createdAt": "2025-09-20T11:50:00Z",
+    "assignedTo": "Karen White",
+    "requestedBy": "Tom Hardy",
+    "userImg": "https://i.ibb.co/bj69Xkys/images.jpg"
+  },
+  {
+    "ticketId": "TICK1005",
+    "subject": "Printer not working",
+    "description": "The office printer is showing a paper jam error, but there is no jam.",
+    "status": "Pending",
+    "priority": "Medium",
+    "category": "Hardware",
+    "createdAt": "2025-09-21T10:10:00Z",
+    "assignedTo": "Ben Carter",
+    "requestedBy": "Lara Croft",
+    "userImg": "https://i.ibb.co/bj69Xkys/images.jpg"
+  }
+]
